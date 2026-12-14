@@ -1,2 +1,2 @@
-# From Diversity to Consensus: Multi-Agent KG Generation via Teacher-Student Paradigm
+# Dynamic Diversity-Consensus Balancing via Student-Teacher Multi-Agent KG
 
